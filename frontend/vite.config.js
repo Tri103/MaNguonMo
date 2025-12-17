@@ -5,9 +5,9 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   plugins: [react()],
   // THÊM DÒNG DƯỚI NÀY (Thay đúng tên Repo của bạn vào)
-  base: '/DH52201216_TranTuanPhong/', 
+  base: '/DH52201637_TRANDINHTRI/', 
   server: {
     host: true,
-    port: 5173
+    port: 5174
   }
 })
