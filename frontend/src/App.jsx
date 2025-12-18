@@ -27,7 +27,7 @@ function App() {
 
   return (
     <div className="container">
-      <h1 style={{color: 'blue'}}>TRAN DINH TRI</h1>
+      <h1 style={{color: 'blue'}}>TRAN DINH TRI_DH52201637_ChieuThu5</h1>
       <h1>Bài Thi Cuối Kỳ</h1>
       <p className="subtitle">Hệ thống quản lý mã nguồn mở</p>
       
